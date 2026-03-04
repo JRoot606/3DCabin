@@ -1,0 +1,10 @@
+# Node dependencies (huge; never commit)
+node_modules/
+
+# Order log file (can include customer info)
+orders.jsonl
+
+# OS junk
+.DS_Store
+Thumbs.db
+``

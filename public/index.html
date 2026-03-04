@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>3DCabin — Tiny 3D Print Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header">
+    <h1>🧩 3DCabin</h1>
+    <p>Pick a print, submit an order request — simple & friendly.</p>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Featured Prints (6)</h2>
+      <div id="prints" class="prints-grid"></div>
+    </section>
+
+    <section class="order-section">
+      <h2>Submit an Order Request</h2>
+
+      <div id="status" class="status hidden"></div>
+
+      <form id="orderForm" class="order-form" novalidate>
+        <label>
+          Choose a print (required)
+          <select id="printId" name="printId" required>
+            <option value="">-- Select one --</option>
+          </select>
+        </label>
+
+        <label>
+          Quantity (required)
+          <input id="quantity" name="quantity" type="number" min="1" step="1" value="1" required />
+        </label>
+
+        <label>
+          Your name (required)
+          <input id="customerName" name="customerName" type="text" placeholder="Jane Doe" required />
+        </label>
+
+        <label>
+          Email (required)
+          <input id="email" name="email" type="email" placeholder="jane@example.com" required />
+        </label>
+
+        <label>
+          Shipping address (required)
+          <textarea id="shippingAddress" name="shippingAddress" rows="3" placeholder="Street, City, State, ZIP" required></textarea>
+        </label>
+
+        <label>
+          Notes (optional)
+          <textarea id="notes" name="notes" rows="3" placeholder="Color request, special instructions, etc."></textarea>
+        </label>
+
+        <button type="submit" class="btn">✨ Submit Order Request</button>
+      </form>
+
+      <p class="tiny-note">(No payment yet — this just sends a request so you can follow up.)</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with ✨ vibes ✨ and filament.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

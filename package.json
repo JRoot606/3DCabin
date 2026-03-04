@@ -1,0 +1,13 @@
+{
+  "name": "3dcabin",
+  "version": "1.0.0",
+  "description": "Tiny 3D prints shop - order request form",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
